@@ -1,7 +1,7 @@
 """Entry: writes the final line verbatim to entry.txt under $OUTPUT_DIR (default /output)."""
 import os
 from pathlib import Path
-ENTRY = '3 a.m. by the charging cable: I bit your thumb, now we both scroll in the dark.'
+ENTRY = '3:07 a.m. by the charging cable: bit your thumb mid-scroll. Welcome back to the feed.'
 def main():
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
